@@ -1,15 +1,15 @@
 {
-  "version": "0.37.1",
-  "notes": "KOrder 0.37.1",
-  "pub_date": "2026-12-01T02:37:14.525Z",
+  "version": "0.47.4",
+  "notes": "KOrder 0.47.4",
+  "pub_date": "2026-12-05T08:55:37.652Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWjEvSllKcWRQZytLSlZ5b2ZDdFl5SVBGSHZGY1o1S25zVFcyN0t5aG1XYllJeUlVaGNBRzVhY2N0ZG5DRkVVYk9rOEdKY3ZVLzJFQ3dyZnl4RHArSnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkyMzM0CWZpbGU6S09yZGVyIERldl8wLjM3LjFfeDY0LXNldHVwLmV4ZQozL1luRWRjR0x3SEh5UmI3UDB6bExnbGN6aE8xcW5KaEtPUXpxdGhzOExVN0s0dHVHUUNNQWRYcmYzUXRBV0ZQb2RBQWxmMldqaDNlcXNIUklXNUtEZz09Cg==",
-      "url": "https://github.com/korder-eric/korder-dev-releases/releases/download/korder-v0.37.1/KOrder.Dev_0.37.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWi9pczA5cVEyTDJwa3A4aGJsTktuSUw5NUdXa1dIZjI2djhvdTdtSG44S1dLYnVjemN2Q25oK3BFbnpRcFg0emN2YTBNKzlyWUtHZDZtcTFjZk9BM2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDYwODU1CWZpbGU6S09yZGVyIERldl8wLjQ3LjRfeDY0LXNldHVwLmV4ZQpyRTg3MzhRZ3B2Q24yT2RLM0QrSEpRTkVPSGM5MSs3M1pkdkJ1WU9WOGR3ZFpFb2RrelFjMTB1VG1KQUJiMWdLbFdWNHB0YllzNy9Tcisza0tiYmFEUT09Cg==",
+      "url": "https://github.com/korder-eric/korder-dev-releases/releases/download/korder-v0.47.4/KOrder.Dev_0.47.4_x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWitwMVRISStLa093NXY1OXZXVjQ4UitRZDdOQWdJbGFBVlNJdjJqdmhMOWdWRlcveWs5K0Nack1LOTZOdFhIRjJpaVptazlMVWhyYTF1b24zRnRabnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDkyNjExCWZpbGU6S09yZGVyIERldl8wLjM3LjFfYXJtNjQtc2V0dXAuZXhlCnBucERMZXRtN01XTXVxSFB5ZmppeDFFR0FYaWpUdUdlUkVGdnpOWGJvT09HbGdGZ2F2STFQeE9PbXF4cVByVHI4S2wrUGNJNWVHbTVGWmVtakE3UEJBPT0K",
-      "url": "https://github.com/korder-eric/korder-dev-releases/releases/download/korder-v0.37.1/KOrder.Dev_0.37.1_arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRN08xS0oxUVhLWjZqTnhhNHEyVnFySVlPMVAvSmU2ZEJhOGhpQjhnTjNQNVBCTTlFVmpHRW96VlVKLy9tcU0vN084Wm1EY0txN0ZhZHBkREpIK21oMTNlVVpBTXR6UVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDYwODA1CWZpbGU6S09yZGVyIERldl8wLjQ3LjRfYXJtNjQtc2V0dXAuZXhlCnM3Y293MWJha2pzb2MrdHlJY3pHbEJxUEZ3Mkk2M05mQXFpZ0hIekUyK0ZMRFJrNmsyWHl1UzJwcTJOdXlHLzdXVjNSbHJTNnU0bHBwTkwzYVBGdUN3PT0K",
+      "url": "https://github.com/korder-eric/korder-dev-releases/releases/download/korder-v0.47.4/KOrder.Dev_0.47.4_arm64-setup.exe"
     }
   }
 }
